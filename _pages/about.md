@@ -1,7 +1,7 @@
 ---
 layout: archive
 permalink: /
-title: "About me"
+title: "Wang Xia"
 excerpt: "About me"
 author_profile: true
 redirect_from: 
