@@ -163,13 +163,17 @@ Proceedings of the International Conference on Multimedia Retrieval (ICMR), 2024
 -  <strong>*2015 - 2019*, B.E. in Computer Science and Technology, Zhejiang University of Technology.</strong> <br>  
 <br/>
 
+# Services
+***
 
+-  <strong>PC Member/Session Chair (ChinaVis 2026)</strong> <br>
+-  <strong>PC Member (IUI 2027)</strong> <br>
 
 # 💬 Review
 ***
 <strong>IEEE VIS</strong> 2025, 2026, <strong>EuroVis</strong> 2025, 2026, <strong>PacificVis</strong> 2025, <strong>ICMR</strong> 2026
 
-<strong>CHI</strong> 2025, 2026, <strong>UIST</strong> 2025, <strong>IUI</strong> 2025, 2026, <strong>CSCW</strong> 2025, <strong>VR</strong> 2025
+<strong>CHI</strong> 2025, 2026, <strong>UIST</strong> 2025, <strong>IUI</strong> 2025, 2026, 2027, <strong>CSCW</strong> 2025, <strong>VR</strong> 2025
 
 <strong>IEEE TVCG</strong>, <strong>IEEE TCSVT</strong>, <strong>Scientific Reports</strong>
 
