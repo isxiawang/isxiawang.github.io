@@ -163,7 +163,7 @@ Proceedings of the International Conference on Multimedia Retrieval (ICMR), 2024
 -  <strong>*2015 - 2019*, B.E. in Computer Science and Technology, Zhejiang University of Technology.</strong> <br>  
 <br/>
 
-# Services
+# 🧩 Services
 ***
 
 -  <strong>PC Member/Session Chair (ChinaVis 2026)</strong> <br>
