@@ -22,7 +22,7 @@ More information will be update soon.
 
 News
 ======
-<strong>[Mar. 2026]</strong>  Our paper "Visual Analytics Framework for Multimodal Reasoning of Vision-Language Models" has accepted by <strong>Journal of Computer-Aided Design & Computer Graphics</strong>. 🎉
+<strong>[Mar. 2026]</strong>  Our paper "Visual Analytics Framework for Multimodal Reasoning of Vision-Language Models" has accepted by <strong>Journal of Computer-Aided Design & Computer Graphics</strong>. 🎉       
 <strong>[Mar. 2026]</strong>  Our paper "Enhanced Visual Exploration and Interactive Retrieval of Pedestrian Images With Incremental User Feedback" has published at <strong>Computer Graphics Forum</strong>. 🎉       
 <strong>[Jul. 2025]</strong>  Our paper "Enhancing Visual Analysis in Person Re-Identification with Vision-Language Models" has been invited to be presented at <strong>SIGGRAPH Asia 2025</strong> in 📍HongKong. 🎉       
 <strong>[Jul. 2025]</strong> Our paper "Enhancing Visual Analysis in Person Re-Identification with Vision-Language Models" was accepted by <strong>IEEE Computer Graphics and Applications</strong>. 🎉       
