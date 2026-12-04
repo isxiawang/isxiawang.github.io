@@ -148,7 +148,8 @@ Proceedings of the International Conference on Multimedia Retrieval (ICMR), 2024
 ***
 
 -  <strong>(PI) National Natural Science Foundation of China, 2027–2029</strong>
--  <strong>(PI) Youth Fund Cultivation Project, 2026</strong>
+-  <strong>(PI) Youth Fund Cultivation Project, 2026</strong><br>  
+<br/>
 
 
 
