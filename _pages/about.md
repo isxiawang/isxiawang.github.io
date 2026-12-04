@@ -160,7 +160,8 @@ Proceedings of the International Conference on Multimedia Retrieval (ICMR), 2024
 *Lecturer*  at the School of Artificial Intelligence <br>
 -  <strong>*2019 - 2025*, Zhejiang University of Technology.</strong> <br>
 *Ph.D* in Computer Science and Technology <br>
--  <strong>*2015 - 2019*, B.E. in Computer Science and Technology, Zhejiang University of Technology.</strong> <br>  
+-  <strong>*2015 - 2019*, Zhejiang University of Technology.</strong> <br>
+*B.E.* in Computer Science and Technology<br>  
 <br/>
 
 # 🧩 Services
