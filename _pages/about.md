@@ -9,7 +9,7 @@ redirect_from:
   - /about.html
 ---
 <div style="background-color: #f6f1f1; padding: 10px; ">
-🌹 Welcome! This is Wang Xia (夏旺), a Ph.D student in Zhejiang University of Technology. 
+🌹 Welcome! This is Wang Xia (夏旺), a Lecturer at the School of Artificial Intelligence, Jiaxing University.
 I joined the Data Visualization Group at Zhejiang University of Technology (ZjutVis) 
 in 2019 and under the supervision of <a href="https://www.zust.edu.cn/info/1016/16168.htm">Prof. Ronghua Liang </a>
 and <a href="https://godoorsun.org/">Prof. Guodao Sun </a>. 
@@ -20,8 +20,9 @@ More information will be update soon.
 </div>
 <br/>
 
-News (Last Update: 03/31/2026)
+News
 ======
+<strong>[Mar. 2026]</strong>  Our paper "Visual Analytics Framework for Multimodal Reasoning of Vision-Language Models" has accepted by <strong>Journal of Computer-Aided Design & Computer Graphics</strong>. 🎉
 <strong>[Mar. 2026]</strong>  Our paper "Enhanced Visual Exploration and Interactive Retrieval of Pedestrian Images With Incremental User Feedback" has published at <strong>Computer Graphics Forum</strong>. 🎉       
 <strong>[Jul. 2025]</strong>  Our paper "Enhancing Visual Analysis in Person Re-Identification with Vision-Language Models" has been invited to be presented at <strong>SIGGRAPH Asia 2025</strong> in 📍HongKong. 🎉       
 <strong>[Jul. 2025]</strong> Our paper "Enhancing Visual Analysis in Person Re-Identification with Vision-Language Models" was accepted by <strong>IEEE Computer Graphics and Applications</strong>. 🎉       
@@ -141,12 +142,23 @@ Proceedings of the International Conference on Multimedia Retrieval (ICMR), 2024
 
 <br/>
 
+
+
+# 🛫 Projects
+
+-  <strong>(PI) National Natural Science Foundation of China, 2027–2029</strong>
+-  <strong>(PI) Youth Fund Cultivation Project / General Program Cultivation Project, 2026</strong>
+
+
+
 # 📖 Experience
 ***
 
--  <strong>*2019.09 - now*, Zhejiang University of Technology.</strong> <br>
+-  <strong>*2026 - now*, Jiaxing University.</strong> <br>
+*Lecturer*  at the School of Artificial Intelligence <br>
+-  <strong>*2019 - 2025*, Zhejiang University of Technology.</strong> <br>
 *Ph.D* in Computer Science and Technology <br>
--  <strong>*2015.09 - 2019.06*, B.E. in Computer Science and Technology, Zhejiang University of Technology.</strong> <br>  
+-  <strong>*2015 - 2019*, B.E. in Computer Science and Technology, Zhejiang University of Technology.</strong> <br>  
 <br/>
 
 
@@ -157,9 +169,12 @@ Proceedings of the International Conference on Multimedia Retrieval (ICMR), 2024
 
 <strong>CHI</strong> 2025, 2026, <strong>UIST</strong> 2025, <strong>IUI</strong> 2025, 2026, <strong>CSCW</strong> 2025, <strong>VR</strong> 2025
 
-<strong>IEEE TVCG</strong>, <strong>IEEE TCSVT</strong>
+<strong>IEEE TVCG</strong>, <strong>IEEE TCSVT</strong>, <strong>Scientific Reports</strong>
 
 <strong>China Vis</strong> 2022, 2024, 2026
+
+
+
 
 
 
