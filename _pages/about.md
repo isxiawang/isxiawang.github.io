@@ -10,7 +10,7 @@ redirect_from:
 ---
 <div style="background-color: #f6f1f1; padding: 10px; ">
 🌹 Welcome! This is Wang Xia (夏旺), a Lecturer at the School of Artificial Intelligence, Jiaxing University.
-I joined the Data Visualization Group at Zhejiang University of Technology (ZjutVis) 
+I received my B.Eng. and Ph.D. from Zhejiang University of Technology. I joined the Data Visualization Group at Zhejiang University of Technology (ZjutVis) 
 in 2019 and under the supervision of <a href="https://www.zust.edu.cn/info/1016/16168.htm">Prof. Ronghua Liang </a>
 and <a href="https://godoorsun.org/">Prof. Guodao Sun </a>. 
 My research interests are <Strong>interactive machine learning</Strong>, <Strong>image/video analysis</Strong>, and <Strong>information visualization</Strong>. <br>  
